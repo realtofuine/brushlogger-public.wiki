@@ -25,6 +25,19 @@
 |<img src="success.png" alt="Verifying" width="200">|When you click save, wait for the small "Success!" message to appear. This indicates that your brushing time has been saved.|
 
 # Step 5: Accessing and viewing data
-# Step 6: Downloading the smartwatch app and logging in
-# Step 7: Calibrating brush data
-# Step 8: Starting brush detection service
+|Image|Instructions|
+|-----|---|
+|<img src="data_testing.png" alt="Verifying" width="200">|To see your brushing log and past brushing data, click on the "Data" button in the bottom navigation bar. As more brushes are logged, they will appear on this screen.|
+|<img src="sorting.png" alt="Verifying" width="200">|To sort data, click on the 3 horizontal lines icon in the top right and select which option you would like.|
+|<img src="delete_one.png" alt="Verifying" width="200">|To delete a record, long press (press and hold) on any one of the items and click "Yes" in the delete brush confirmation popup.|
+|<img src="delete_all_data.png" alt="Verifying" width="200">|To delete all your past brushing entries at once, click on the trash icon in the top right corner and click "Confirm" in the delete all data confirmation popup.|
+
+# Step 6: Changing Profile Settings
+|Image|Instructions|
+|-----|---|
+|<img src="profile_testing.png" alt="Verifying" width="200">|To change your profile settings, click on the "Profile" button in the bottom navigation bar.|
+|<img src="settings_changed.png" alt="Verifying" width="200">|To add options for recording flossing and using mouthwash, click on the sliders and <b>click save once done</b>. You will be returned to the brush logging screen once the save button is clicked.|
+
+# Step 7: Downloading the smartwatch app and logging in
+# Step 8: Calibrating brush data
+# Step 9: Starting brush detection service
