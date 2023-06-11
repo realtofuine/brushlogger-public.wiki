@@ -65,4 +65,5 @@
 |<img src="service_started.png" alt="Verifying"><br><img src="brushservice_active.png" alt="Verifying">|Next, click on the "Start Service" button. You will receive a notification that the Brush Logging Service is active. <b>If this notification does not appear, the service has failed to start and you can report a bug on the Github issues page.</b> <u>The service only starts checking for brushing times 30 seconds after the service is started.</u><br><br>Now, whenever you brush, a notification should appear letting you know that it believes you are currently brushing. If this is not the case, simply click the "I am not brushing" button on the notification and it will not save that time as a brushing time.|
 
     Thank you for using the app and I hope that you enjoy!
+    
                          - Tofuine, the Developer
