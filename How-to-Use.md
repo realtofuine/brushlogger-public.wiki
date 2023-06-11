@@ -13,7 +13,17 @@
 |<img src="sign_out.png" alt="Verifying" width="200">|Once you have verified your email, log out of the app by clicking on the three dots in the top right corner and then "Sign Out".|
 
 # Step 3: Logging in
+|Image|Instructions|
+|-----|---|
+|<img src="create_account.png" alt="Verifying" width="200">|To login, click on the "Begin" button again and then enter your email and password. If you have forgotten your password, simply click on the "Forgot Password" button and enter your email. Then, check your email and click on the link to set a new password.|
+|<img src="home_screen.png" alt="Verifying" width="200">|Once you have logged in, you should see that the "Verify Now" button has gone (if you have already verified your email). You also now have access to all the features in the app, as seen in the bottom navigation bar.|
+
 # Step 4: Adding brush data manually
+|Image|Instructions|
+|-----|---|
+|<img src="create_account.png" alt="Verifying" width="200">|To add brushing data manually, simply click the "Start Timer" button when you begin brushing and the "Stop Timer" button when you stop brushing. You will notice that text appears each time you click one of the buttons - these are the logged start and stop times. <b>Remember to click the "Save" button once done.</b>|
+|<img src="success.png" alt="Verifying" width="200">|When you click save, wait for the small "Success!" message to appear. This indicates that your brushing time has been saved.|
+
 # Step 5: Accessing and viewing data
 # Step 6: Downloading the smartwatch app and logging in
 # Step 7: Calibrating brush data
