@@ -1,4 +1,14 @@
 # Step 1: Creating an account
+
+|Image|Instructions|
+|-----|---|
+|<img src="begin_screen.png" alt="Logo" width="200">|After installing the app from the Google Play Store, open it and click on the "Begin" button.|
+|     |   |
+|     |   |
+
+
+
+
 # Step 2: Verifying email
 # Step 3: Logging in
 # Step 4: Adding brush data manually
